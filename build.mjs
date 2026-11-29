@@ -29,7 +29,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>인포그래픽으로 알아보는 술</title>
+<title>인포그래픽으로 말아주는 술</title>
 <meta name="description" content="양조주, 증류주, 혼성주를 원료와 발효 방식으로 나눠 보는 술 분류 인포그래픽.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>${k.ISO_CSS}${read("base.css")}${read("site.css")}</style>
@@ -38,8 +38,9 @@ const html = `<!doctype html>
 <body class="iso" data-theme="dark">
 <header class="top">
   <div class="wrap">
+    <a class="home-link" href="https://bakkssi.github.io/sul-home/">← 전체 목록</a>
     <p class="eyebrow">SUL · ${DRINKS.length} DRINKS</p>
-    <h1>인포그래픽으로 알아보는 <em>술</em></h1>
+    <h1>인포그래픽으로 말아주는 <em>술</em></h1>
     <p class="lede">술은 원료, 발효 방식, 증류 여부, 섞는지 여부로 나눌 수 있어요. 왼쪽에서 술을 고르면 그 술이 거치는 단계만 밝게 보여요. <a class="lede-link" href="https://bakkssi.github.io/whisky-anatomy/">위스키 편 보기 →</a></p>
     <button class="theme" type="button" aria-label="밝은/어두운 테마 바꾸기"><span class="theme-sun">☀</span><span class="theme-moon">☾</span></button>
   </div>
