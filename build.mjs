@@ -41,7 +41,7 @@ const html = `<!doctype html>
     <a class="home-link" href="https://bakkssi.github.io/sul-home/">← 전체 목록</a>
     <p class="eyebrow">SUL · ${DRINKS.length} DRINKS</p>
     <h1>인포그래픽으로 말아주는 <em>술</em></h1>
-    <p class="lede">술은 원료, 발효 방식, 증류 여부, 섞는지 여부로 나눌 수 있어요. 왼쪽에서 술을 고르면 그 술이 거치는 단계만 밝게 보여요. <a class="lede-link" href="https://bakkssi.github.io/whisky-anatomy/">위스키 편 보기 →</a></p>
+    <p class="lede">술은 원료, 발효 방식, 증류 여부, 섞는지 여부로 나눌 수 있어요. 왼쪽에서 술을 고르면 그 술이 거치는 단계만 밝게 보여요. <a class="lede-link" href="https://bakkssi.github.io/whisky/">위스키 편 보기 →</a></p>
     <button class="theme" type="button" aria-label="밝은/어두운 테마 바꾸기"><span class="theme-sun">☀</span><span class="theme-moon">☾</span></button>
   </div>
 </header>
