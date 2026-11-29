@@ -1,0 +1,53 @@
+
+/* 술 분류 아코디언 */
+.acc{border-top:1px solid var(--line)}
+.acc-group{border-bottom:1px solid var(--line)}
+.acc-head{display:flex;align-items:center;gap:8px;width:100%;padding:11px 4px;border:0;background:none;color:var(--anatomy-strong);font:inherit;font-size:14.5px;font-weight:700;text-align:left;cursor:pointer}
+.acc-head:hover{color:var(--amber)}
+.acc-head:focus-visible{outline:2px solid var(--amber);outline-offset:-2px;border-radius:6px}
+.acc-head small{font:11px var(--anatomy-mono);color:var(--amber)}
+.acc-group[data-open] .caret{transform:rotate(225deg) translate(-2px,0)}
+.acc-group[data-open] .acc-body{grid-template-rows:1fr}
+.acc-inner{min-height:0;overflow:hidden}
+.acc-group[data-open] .acc-inner{padding:0 0 10px}
+.acc-row{padding:6px 0}
+.acc-label{margin:0 0 5px;font-size:12px;color:var(--anatomy-muted)}
+.acc-chips{display:flex;flex-wrap:wrap;gap:5px}
+.acc-chips .chip{margin:0}
+.cls-dot{width:9px;height:9px;border-radius:2px}
+.cls-brew{background:#c9a24a}.cls-dist{background:#8fb7c9}.cls-other{background:#9a8f80}
+
+/* 쓰지 않는 단계는 흐리게 */
+.stage{transition:opacity .45s var(--anatomy-ease)}
+.stage:not([data-on]){opacity:.2}
+.step-tag{transition:opacity .45s}
+.step-tag:not([data-on]){opacity:.35}
+.step-tag[data-on] .iso-face-text{fill:var(--anatomy-lit)}
+
+/* 재질 */
+.wood{--m:#a8763f}.apple{--m:#c2423a}.sack{--m:#c9b48a}.honey{--m:#d9a33a}.cane{--m:#9fb05a}.onggi{--m:#6b4128}.nuruk{--m:#c9a978}.copper{--m:#c7774a}.infuse{--m:#c8573a}
+.wood,.apple,.sack,.honey,.cane,.onggi,.nuruk,.copper,.infuse{--mk:.55}
+.iso[data-theme="light"] .wood,.iso[data-theme="light"] .apple,.iso[data-theme="light"] .sack,.iso[data-theme="light"] .honey,.iso[data-theme="light"] .cane,.iso[data-theme="light"] .onggi,.iso[data-theme="light"] .nuruk,.iso[data-theme="light"] .copper,.iso[data-theme="light"] .infuse{--mk:.7}
+:is(.wood,.apple,.sack,.honey,.cane,.onggi,.nuruk,.copper,.infuse) :is(.iso-fill,.iso-shade[data-shade="3"]){fill:color-mix(in srgb,var(--m) calc(var(--mk)*96%),var(--anatomy-paper))}
+:is(.wood,.apple,.sack,.honey,.cane,.onggi,.nuruk,.copper,.infuse) .iso-shade[data-shade="2"]{fill:color-mix(in srgb,var(--m) calc(var(--mk)*88%),var(--anatomy-paper))}
+:is(.wood,.apple,.sack,.honey,.cane,.onggi,.nuruk,.copper,.infuse) :is(.iso-shade[data-shade="1"],.iso-shade[data-shade="0"]){fill:color-mix(in srgb,var(--m) calc(var(--mk)*76%),var(--anatomy-paper))}
+:is(.wood,.apple,.sack,.honey,.cane,.onggi,.nuruk,.copper,.infuse) .iso-top{fill:color-mix(in srgb,var(--m) calc(var(--mk)*104%),var(--anatomy-paper))}
+:is(.wood,.apple,.sack,.honey,.cane,.onggi,.nuruk,.copper,.infuse) :is(.iso-shade,.iso-top){stroke:none!important}
+.copper .tb-body,.copper .tb-fill{fill:color-mix(in srgb,var(--m) calc(var(--mk)*80%),var(--anatomy-paper))}
+.grain-dots circle{fill:#b8955a}
+#bench-stage .dram{--dram:inherit}
+.bubbles circle,.sugar circle{opacity:.8}
+
+/* 카드 */
+.facts-2{grid-template-columns:repeat(2,1fr)!important}
+.path{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.path li{padding:5px 10px;border-radius:999px;font-size:13px;background:color-mix(in srgb,var(--dram) 18%,transparent);color:var(--anatomy-strong)}
+.path li+li::before{content:"→";margin:0 8px 0 -2px;color:var(--anatomy-muted)}
+.path li+li{padding-left:6px}
+.tip a{font-weight:600;text-decoration:none}
+#info .info-tag{color:var(--anatomy-strong);filter:none;font-weight:500}
+.acc-chips .chip i{box-shadow:0 0 0 1px color-mix(in srgb,var(--anatomy-mid) 60%,transparent)}
+.info-swatch{box-shadow:inset 0 0 0 1.5px var(--anatomy-mid)}
+.lede-link{margin-left:8px;text-decoration:none;font-weight:600;white-space:nowrap}
+.view-nav[hidden]{display:none}
+@media (max-width:760px){#bench-stage[data-pan] svg{width:720px;max-width:none}}
